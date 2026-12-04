@@ -2,17 +2,17 @@
 title: "Carreira"
 ---
 
-**Últimos cargos**
+**Já atuei como:**
 
-- Coordenadora de Operações Tech
-- Product Owner
-- Coordenadora Front-end
-- Analista de Desenvolvimento Front-end
+- Front-end Software Developer
+- Full Stack Software Engineer
+- Engineering Manager / Coordenadora de Desenvolvimento
+- Coordenadora de Operações
 
 <!-- split -->
 
-**Educação**
+**Sou formada em:**
 
-- MBA em Educação Corp. e Gestão do Conhecimento na Estácio
-- MBA em Gestão de Projetos na UNISINOS
-- Bacharel em Sistemas de Informação na UNISUL
+- Sistemas de Informação (bacharel), pela UNISUL
+- Gestão de Projetos (MBA), pela UNISINOS
+- Educação Corp. e Gestão do Conhecimento (MBA), pela Estácio
