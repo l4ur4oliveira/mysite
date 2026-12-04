@@ -4,7 +4,6 @@ import type { AstroComponentFactory } from "astro/runtime/server/index.js";
 import "../styles/global.css";
 import * as HeroContent from "../content/hero.md";
 import * as AboutWork from "../content/about-and-work.md";
-import * as Skills from "../content/skills.md";
 import * as Projects from "../content/projects.md";
 
 import BaseHead from "../components/BaseHead.astro";
@@ -17,21 +16,9 @@ import { formatDateShort } from "../lib/format-date.ts";
 import { marked } from "marked";
 
 import CaretDoubleDown from "phosphor-astro/CaretDoubleDown.astro";
-import ChatCircleDots from "phosphor-astro/ChatCircleDots.astro";
-import Clock from "phosphor-astro/Clock.astro";
-import Code from "phosphor-astro/Code.astro";
 import EnvelopeSimple from "phosphor-astro/EnvelopeSimple.astro";
-import FigmaLogo from "phosphor-astro/FigmaLogo.astro";
-import FileJs from "phosphor-astro/FileJs.astro";
-import GitBranch from "phosphor-astro/GitBranch.astro";
 import GithubLogo from "phosphor-astro/GithubLogo.astro";
-import Kanban from "phosphor-astro/Kanban.astro";
-import Layout from "phosphor-astro/Layout.astro";
 import LinkedinLogo from "phosphor-astro/LinkedinLogo.astro";
-import Palette from "phosphor-astro/Palette.astro";
-import PresentationChart from "phosphor-astro/PresentationChart.astro";
-import TrendUp from "phosphor-astro/TrendUp.astro";
-import Users from "phosphor-astro/Users.astro";
 
 import type { MarkdownInstance } from "astro";
 
@@ -41,27 +28,6 @@ type PostFrontmatter = {
   imageUrl?: string;
   imageAlt?: string;
   imageAuthor?: string;
-};
-
-interface Skill {
-  name: string;
-  description: string;
-  icons: string[];
-}
-
-const iconMap: Record<string, AstroComponentFactory> = {
-  ChatCircleDots,
-  Clock,
-  Code,
-  GitBranch,
-  FileJs,
-  FigmaLogo,
-  Kanban,
-  Layout,
-  Palette,
-  PresentationChart,
-  TrendUp,
-  Users,
 };
 
 const aboutWorkContent = AboutWork.rawContent().split("<!-- split -->");
@@ -106,32 +72,6 @@ const hasHidden = posts.some((p) => p.hidden);
           </div>
           <div class="flex">
             <a href="/resume" class="w-full md:w-auto flex items-center justify-center px-6 py-3 rounded-md shadow-md bg-lime-400 text-teal-800 hover:bg-teal-800 hover:text-lime-400 font-oxygen-mono transform hover:scale-105 transition-transform duration-200">Ver currículo completo</a>
-          </div>
-        </div>
-      </section>
-      <section id="skills" class="bg-teal-50 dark:bg-teal-900 transition-colors duration-300">
-        <div class="max-w-6xl m-auto px-6 py-10 md:py-20">
-          <h2 class="text-4xl font-oxygen-mono text-teal-800 dark:text-lime-400 mb-10 transition-colors duration-300">{Skills.frontmatter.title}</h2>
-          <div class="w-full">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
-              {
-                Skills.frontmatter.skills.map((skill: Skill) => (
-                  <article class="flex flex-col justify-between h-full rounded-lg bg-white dark:bg-teal-700 shadow-md p-6 transform hover:scale-105 hover:shadow-lg transition-all duration-200">
-                    <div>
-                      <h3 class="mb-2 text-lg font-semibold text-teal-800 dark:text-lime-400">{skill.name}</h3>
-                      <p class="text-teal-800 dark:text-teal-300 leading-7">{skill.description}</p>
-                    </div>
-                    <div class="mt-6 flex items-center gap-3">
-                      {(skill.icons || []).slice(0, 3).map((iconName) => {
-                        const Icon = iconMap[iconName];
-
-                        return Icon && <Icon weight="bold" class="w-8 h-8 p-2 rounded-md bg-lime-400 text-teal-800" />;
-                      })}
-                    </div>
-                  </article>
-                ))
-              }
-            </div>
           </div>
         </div>
       </section>
