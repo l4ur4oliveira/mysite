@@ -383,3 +383,10 @@ section {
     transform-origin: center;
   }
 }
+
+@media print {
+  body * {
+    background-color: white !important;
+    color: var(--color-teal-900) !important;
+  }
+}

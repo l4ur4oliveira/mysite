@@ -25,7 +25,7 @@ import DownloadSimple from "phosphor-astro/DownloadSimple.astro";
               MyResume.frontmatter.details.map((item: { title: string; text: string; url?: string; icon: string }, index: number) => {
                 return (
                   <>
-                    <span class="font-bold">{item.title}: </span>{item.text} {MyResume.frontmatter.details.length - 1 === index ? '' : ' |'}
+                    <span class="font-bold">{item.title}: </span>{item.text} {MyResume.frontmatter.details.length - 1 === index ? '' : ' | '}
                   </>
                 );
               })
