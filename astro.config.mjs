@@ -12,7 +12,10 @@ export default defineConfig({
   integrations: [
     react(),
     sitemap({
-      filter: (page) => !page.includes("/favorites"),
+      filter: (page) => {
+        const pathname = new URL(page).pathname;
+        return !pathname.includes("/favorites") && !/^\/resume\/.+/.test(pathname);
+      },
     }),
   ],
 

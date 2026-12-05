@@ -1,37 +1,55 @@
 User-agent: *
 Allow: /
+Allow: /resume/$
 Disallow: /favorites
+Disallow: /resume/
 
 User-agent: GPTBot
 Allow: /
+Allow: /resume/$
 Disallow: /favorites
+Disallow: /resume/
 
 User-agent: OAI-SearchBot
 Allow: /
+Allow: /resume/$
 Disallow: /favorites
+Disallow: /resume/
 
 User-agent: ChatGPT-User
 Allow: /
+Allow: /resume/$
 Disallow: /favorites
+Disallow: /resume/
 
 User-agent: ClaudeBot
 Allow: /
+Allow: /resume/$
 Disallow: /favorites
+Disallow: /resume/
 
 User-agent: Claude-SearchBot
 Allow: /
+Allow: /resume/$
 Disallow: /favorites
+Disallow: /resume/
 
 User-agent: PerplexityBot
 Allow: /
+Allow: /resume/$
 Disallow: /favorites
+Disallow: /resume/
 
 User-agent: Google-Extended
 Allow: /
+Allow: /resume/$
 Disallow: /favorites
+Disallow: /resume/
 
 User-agent: Applebot-Extended
 Allow: /
+Allow: /resume/$
 Disallow: /favorites
+Disallow: /resume/
 
 Sitemap: https://www.oliveilaura.com.br/sitemap-index.xml
