@@ -1,5 +1,5 @@
 ---
-positionTitle: "Engineering Manager | Coordenadora de Desenvolvimento"
+positionTitle: "Engineering Manager"
 details:
     - title: "Location"
       text: "Porto Alegre, RS, Brazil"
